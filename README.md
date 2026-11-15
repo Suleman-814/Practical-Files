@@ -44,7 +44,7 @@ This repository is created to:
 
 These files are intended for learning and reference purposes only. Feel free to use them for study, but avoid submitting them as your own work where originality is required.
 
-## 📄 License
+## License
 
 This repository is shared for educational purposes only.
 
