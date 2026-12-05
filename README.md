@@ -48,4 +48,4 @@ These files are intended for learning and reference purposes only. Feel free to 
 
 This repository is shared for educational purposes only.
 
-**Thank You!!**
+**Thank You!**
